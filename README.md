@@ -1,4 +1,4 @@
-##Hi,i'm Ardra C Suresh
+Hi,i'm Ardra C Suresh
 
 <!--
 **ArdraCSuresh/ArdraCSuresh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
